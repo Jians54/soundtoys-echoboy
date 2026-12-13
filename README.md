@@ -123,3 +123,4 @@ Yes. Enable Sync and pick a note division to lock repeats to the host tempo.
 Soundtoys and Echoboy are trademarks of Soundtoys, Inc. This page is an independent guide and is not affiliated with or endorsed by Soundtoys. Plugin formats and host compatibility depend on the installed version and DAW.
 
 <!-- m:507744214b -->
+
